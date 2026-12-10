@@ -2,7 +2,7 @@ name: BoxIM
 options:
   bundleIdPrefix: vip.yu158
   deploymentTarget:
-    iOS: "14.0"
+    iOS: "15.0"
   xcodeVersion: "15.0"
   createIntermediateGroups: true
 
@@ -25,7 +25,7 @@ targets:
   BoxIM:
     type: application
     platform: iOS
-    deploymentTarget: "14.0"
+    deploymentTarget: "15.0"
     sources:
       - path: Sources
       - path: Resources
