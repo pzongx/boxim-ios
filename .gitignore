@@ -1,0 +1,7 @@
+build/
+DerivedData/
+BoxIM.xcodeproj/
+Payload/
+*.ipa
+*.xcarchive
+.DS_Store
